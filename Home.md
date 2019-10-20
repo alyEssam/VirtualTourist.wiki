@@ -9,6 +9,7 @@ This app allows users specify travel locations around the world, and create virt
 When the app first starts it will open to the map view. Users will be able to zoom and scroll around the map using standard pinch and drag gestures. The center of the map and the zoom level should be persistent. If the app is turned off, the map should return to the same state when it is turned on again. Tapping and holding the map drops a new pin. Users can place any number of pins on the map. When a pin is tapped, the app will navigate to the Photo Album view associated with the pin.
 
 ## Photo Album
+![](https://lh6.googleusercontent.com/KXXQXMHB9ARFljKjF04Vl0vosBtQROzkMsffwlSZCp9UlJE2jf37cjgIiT5IyJf-7M0eWYv-hRUY3J4uKaviA3BNbMMIMfqJL-hH19_dXviJlKKFYohW0Sg9GR_pW0JrVzoHTLo)
 
 If the user taps a pin that does not yet have a photo album, the app will download Flickr images associated with the latitude and longitude of the pin. If no images are found a “No Images” label will be displayed. If there are images, then they will be displayed in a collection view. While the images are downloading, the photo album is in a temporary “downloading” state in which the New Collection button is disabled. The app should determine how many images are available for the pin location, and display a placeholder image for each.
 
